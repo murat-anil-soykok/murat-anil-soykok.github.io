@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://murat-anil-soykok.github.io/sitemap.xml
