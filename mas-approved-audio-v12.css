@@ -1,0 +1,6 @@
+.mas-audio-indicator{position:fixed;left:max(18px,env(safe-area-inset-left));bottom:max(18px,env(safe-area-inset-bottom));z-index:1000;width:40px;height:40px;display:grid;place-items:center;min-width:40px;min-height:40px;padding:0;border:1px solid #747570;background:#101111c9;color:#f2f2ee;border-radius:0;cursor:pointer;touch-action:manipulation}
+.mas-audio-indicator svg{display:block}.mas-audio-indicator[data-playing="true"] .mas-audio-cross,.mas-audio-indicator:not([data-playing="true"]) .mas-audio-waves{display:none}
+.mas-audio-indicator:focus-visible{outline:2px solid #f4f4f1;outline-offset:3px}
+.mas-audio-credit{font:400 .69rem/1.4 Inter,Arial,sans-serif;margin:16px 0 0;color:inherit;opacity:.78;overflow-wrap:anywhere}
+.mas-audio-credit a{color:inherit;text-underline-offset:3px}
+@media(max-width:860px){.mas-video-in-view .mas-audio-indicator{visibility:hidden;pointer-events:none}.mas-audio-indicator{left:max(10px,env(safe-area-inset-left));bottom:max(10px,env(safe-area-inset-bottom));width:39px;height:39px;min-width:39px;min-height:39px}}

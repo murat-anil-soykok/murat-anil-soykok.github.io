@@ -1,0 +1,160 @@
+/* MAS / Volume 08 — cinematic editorial treatment. Original photography, no content substitution. */
+:root{--v8-black:#101111;--v8-white:#f5f3ee;--v8-gray:#b5b5b0;--v8-seam:#373838}
+.editorial-home,.editorial-acting{--edition-paper:#f5f3ee;--edition-ink:#101111;--edition-line:#c7c6c0}
+.editorial-home .mast,.editorial-acting .header{min-height:64px!important;background:var(--v8-black)!important;border-bottom:1px solid #333!important}
+.editorial-home .mast{padding-inline:clamp(20px,4.6vw,75px)}
+.editorial-home .mast .mark{font-size:1.75rem;letter-spacing:-.10em}
+.editorial-home .mast nav{gap:clamp(13px,2vw,32px)}
+.editorial-home .mast nav a,.editorial-acting .header nav a{font-size:.79rem;letter-spacing:.01em;color:#e5e4e0!important}
+.editorial-home .mast .contact-nav{border:0;border-bottom:1px solid #e3e1da;padding:6px 0}
+.editorial-home .hero{min-height:calc(100svh - 64px);background:var(--v8-black);color:var(--v8-white);grid-template-columns:minmax(0,48fr) minmax(0,52fr);grid-template-areas:"copy picture";gap:0;padding:0;align-items:stretch;position:relative;border:0;overflow:hidden}
+.editorial-home .heropic{aspect-ratio:auto;height:100%;min-height:620px;border-left:1px solid #202020;align-self:stretch;background:#242424;position:relative}
+.editorial-home .heropic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:56% 40%;filter:grayscale(100%) contrast(1.09) brightness(.89)}
+.editorial-home .hero-copy{padding:clamp(54px,8vh,100px) clamp(24px,4.6vw,78px);align-self:center;color:var(--v8-white);position:relative}
+.editorial-home .hero h1{font-family:Editorial,Playfair,Georgia,serif!important;font-weight:400!important;letter-spacing:-.075em!important;font-size:clamp(66px,7.3vw,123px)!important;line-height:.86!important;color:var(--v8-white);margin:30px 0 25px}
+.editorial-home .hero h1 span{font-family:inherit;letter-spacing:inherit;color:inherit;font-weight:inherit;font-size:1.12em;margin-top:.08em}
+.editorial-home .hero .eyebrow,.editorial-home .hero .eyebrow span,.editorial-home .hero .role,.editorial-home .hero .role span,.editorial-home .hero-text,.editorial-home .hero .mas-kinetic-line{color:#c0c0bb}
+.editorial-home .hero .eyebrow{font-size:.72rem;letter-spacing:.17em}
+.editorial-home .hero .role{font-size:1rem;margin:4px 0 15px}
+.editorial-home .hero .mas-kinetic-line{font-size:.63rem;letter-spacing:.15em}
+.editorial-home .hero .mas-kinetic-line i{background:#7d7e78}
+.editorial-home .hero .editorial-facts{display:flex;justify-content:space-between;gap:15px;margin:21px 0 0;padding:13px 0;border-top:1px solid #494a48;border-bottom:0}
+.editorial-home .hero .editorial-facts li{flex:0 1 auto}
+.editorial-home .hero .editorial-facts strong{font-size:1.15rem;font-weight:500;color:#f0efeb}
+.editorial-home .hero .editorial-facts small{color:#aeadab;font-size:.68rem}
+.editorial-home .hero .hero-text{font-size:1rem;line-height:1.52;margin:15px 0 22px;color:#d3d2cc}
+.editorial-home .hero .actions{align-items:center;gap:20px}
+.editorial-home .hero .primary{background:var(--v8-white)!important;border-color:var(--v8-white)!important;color:var(--v8-black)!important;letter-spacing:.1em;padding:12px 17px;min-height:46px;font-size:.78rem}
+.editorial-home .hero .primary .duration,.editorial-home .hero .primary .play-symbol{color:var(--v8-black)}
+.editorial-home .hero .secondary{border:0!important;border-bottom:1px solid #d0d1cc!important;color:#f0efeb!important;background:none!important;padding:5px 0;min-height:0;font-size:.88rem}
+.editorial-home .hero-links,.editorial-home .hero-links a{color:#aeadab;font-size:.71rem;line-height:1.5}
+.editorial-home .hero .image-credit{position:absolute;right:20px;bottom:20px;margin:0;z-index:2;color:#efefec;font-size:.61rem;background:#101111bb;padding:5px 8px}
+.editorial-home .reel-section{background:#1b1c1c;padding-block:clamp(48px,8vw,120px)}
+.editorial-home .reel-editorial{grid-template-columns:minmax(0,.37fr) minmax(0,1.63fr);gap:18px clamp(24px,4vw,60px)}
+.editorial-home .reel-frame{border:0;box-shadow:none}
+.editorial-home .reel-section .section-head h2{font-size:clamp(42px,5.2vw,85px)}
+.editorial-home .works{grid-template-columns:1.6fr 1fr;column-gap:clamp(22px,4vw,65px);row-gap:40px;align-items:start}
+.editorial-home .lead-work{grid-row:span 2}
+.editorial-home .lead-work img{aspect-ratio:1.12;object-position:50% center}
+.editorial-home .work:not(.lead-work) img{aspect-ratio:2.05;object-position:50% center}
+.editorial-home .works .work{border:0;padding-bottom:0}
+.editorial-home .work-content,.editorial-home .lead-work .work-content{padding:14px 0 0}
+.editorial-home .work-content h3{font-size:clamp(24px,3vw,48px)}
+.editorial-home .works .work:not(.lead-work) h3{font-size:clamp(22px,2.2vw,32px)}
+.editorial-home .stage-edit,.editorial-acting .stage-edit{background:transparent;padding:0;margin-top:80px}
+.editorial-home .stage-pictures,.editorial-acting .stage-pictures{display:grid;grid-template-columns:1.6fr 1fr;align-items:end;gap:clamp(18px,3vw,50px)}
+.editorial-home .stage-pictures figure:nth-child(2),.editorial-acting .stage-pictures figure:nth-child(2){margin:0 0 45px}
+.editorial-home .stage-pictures img,.editorial-acting .stage-pictures img{aspect-ratio:auto;height:auto;object-fit:contain;border:0}
+.editorial-home .training-list{display:block;border-top:1px solid #bcbdb7}
+.editorial-home .training-list a{display:grid;grid-template-columns:60px 1fr auto;min-height:0;border:0;border-bottom:1px solid #bcbdb7;padding:22px 0;gap:20px;align-items:center}
+.editorial-home .training-list .more{grid-column:3}
+.editorial-home .training-list h3{font:400 clamp(24px,3.3vw,44px)/1.08 Editorial,Georgia,serif}
+.editorial-home .training-foot{gap:20px}
+.editorial-home .training-foot .secondary{border:0!important;border-bottom:1px solid #777!important;min-height:0;padding:7px 0}
+.editorial-home .filmstrip{gap:0;border-width:1px 0}
+.editorial-home .filmstrip a{border-width:0 0 0 1px}
+.editorial-home .filmstrip a:first-child{border-left:0}
+.editorial-home .press-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,60px)}
+.editorial-home .press-grid article{border:0;border-top:1px solid #696b69;background:transparent;padding:25px 0}
+.editorial-home .press-grid article h3{font:400 clamp(24px,2.4vw,38px)/1.12 Editorial,Georgia,serif}
+.editorial-home .mas-culture-grid,.mas-culture-page .mas-culture-grid{gap:0 45px;margin-top:15px}
+.editorial-home .mas-culture-detail,.mas-culture-page .mas-culture-detail{border:0;border-bottom:1px solid #c3c4bd;background:transparent}
+.editorial-home .mas-culture-detail summary,.mas-culture-page .mas-culture-detail summary{padding:15px 0;min-height:80px}
+.editorial-home .mas-culture-symbol,.mas-culture-page .mas-culture-symbol{background:transparent;color:#111213;width:40px;height:40px}
+.editorial-home .mas-culture-symbol svg,.mas-culture-page .mas-culture-symbol svg{width:35px;height:35px}
+.editorial-home .mas-culture-cards,.mas-culture-page .mas-culture-cards{padding:0}
+.editorial-home .mas-culture-detail summary strong,.mas-culture-page .mas-culture-detail summary strong{font:400 1.65rem/1.15 Editorial,Georgia,serif}
+.editorial-acting:not(.mas-culture-page) .subpage-head.casting-hero{background:var(--v8-black)!important;color:#f5f3ee!important;padding:0!important}
+.editorial-acting .casting-grid{grid-template-columns:1fr 1fr;width:100%;max-width:none;gap:0;align-items:stretch;min-height:470px}
+.editorial-acting .casting-grid>div{align-self:center;padding:clamp(45px,6vw,90px) clamp(24px,5vw,75px)}
+.editorial-acting .casting-hero h1{font:400 clamp(62px,7.2vw,112px)/.9 Editorial,Georgia,serif!important;letter-spacing:-.06em!important;color:#f5f3ee!important}
+.editorial-acting .casting-hero p,.editorial-acting .casting-hero .eyebrow,.editorial-acting .casting-hero .mas-kinetic-line{color:#bebfbb!important}
+.editorial-acting .casting-portrait{height:100%;max-height:640px;min-height:470px;aspect-ratio:auto;object-fit:cover;object-position:54% 35%;filter:grayscale(100%) contrast(1.09) brightness(.91)}
+.editorial-acting .casting-facts{color:#e3e2dc!important;margin:25px 0}
+.editorial-acting .casting-facts li{color:#e3e2dc!important;border-color:#777!important}
+.editorial-acting .casting-hero .casting-actions .btn{border:0!important;border-bottom:1px solid #b2b3ad!important;background:none!important;color:#f5f3ee!important;padding:8px 0;min-height:0}
+.editorial-acting .casting-hero .casting-actions .btn.primary{border:0!important;background:#f5f3ee!important;color:#111!important;padding:13px 18px}
+.editorial-acting .casting-actions{gap:20px!important}
+.editorial-acting .screen-gallery{gap:clamp(18px,3vw,44px)}
+.editorial-acting .credits-top>.links a{border-width:0 0 1px!important;background:transparent!important}
+.mas-culture-page .culture-mast{padding:clamp(45px,6vw,85px) 0}
+.mas-culture-page .culture-mast h1{font-size:clamp(72px,9vw,150px);font-family:Editorial,Georgia,serif;font-weight:400;letter-spacing:-.065em}
+.mas-culture-page .culture-mast h1 em{font-family:inherit}
+.mas-culture-page .culture-jumps{gap:12px 26px;margin:20px 0 15px}
+.mas-culture-page .culture-jumps a{border:0;border-bottom:1px solid #777;padding:5px 0;min-height:38px}
+.mas-culture-page .culture-card,.mas-culture-page .culture-book,.mas-culture-page .venue-card{background:transparent;border:0;border-top:1px solid #a5a79d;padding:20px 0 15px}
+.mas-culture-page .culture-card-grid,.mas-culture-page .culture-book-grid,.mas-culture-page .venue-grid{gap:24px 40px}
+.mas-culture-page .culture-card h3,.mas-culture-page .culture-book h3,.mas-culture-page .venue-card h3{font:400 clamp(23px,2vw,31px)/1.12 Editorial,Georgia,serif}
+.culture-days{gap:0 40px}.culture-days li{border:0;border-top:1px solid #b2b4ac;background:transparent;padding:20px 0}
+.culture-disclosure{border-width:1px 0;background:transparent;padding:0}
+.venue-filters button{border:0;border-bottom:1px solid #777;background:transparent}.venue-filters button[aria-pressed=true]{background:#111}
+.mas-culture-page .culture-map{background:#eeede8}
+.mas-guide-launch{box-shadow:none!important;border:1px solid #70716d!important;border-radius:0!important}
+@media(max-width:850px){.editorial-home .hero-copy{padding:36px 25px}.editorial-home .hero h1{font-size:clamp(57px,8.1vw,88px)!important}.editorial-home .heropic{min-height:560px}.editorial-home .hero .editorial-facts{gap:8px}.editorial-home .hero .editorial-facts small{font-size:.62rem}.editorial-acting .casting-grid>div{padding:40px 25px}}
+@media(max-width:650px){
+.editorial-home .hero{grid-template-columns:1fr;grid-template-areas:"picture" "copy";min-height:0}
+.editorial-home .heropic{height:clamp(340px,100vw,530px);min-height:0;border:0}
+.editorial-home .heropic img{object-position:52% 35%}
+.editorial-home .hero-copy{padding:28px 22px 60px}
+.editorial-home .hero h1{font-size:clamp(65px,13vw,100px)!important;margin:16px 0 20px}
+.editorial-home .hero .image-credit{top:clamp(310px,calc(100vw - 30px),500px);bottom:auto;right:12px}
+.editorial-home .hero .editorial-facts{padding-top:16px;margin-top:20px}
+.editorial-home .hero .editorial-facts small{font-size:.68rem}
+.editorial-home .hero .actions{flex-wrap:wrap;gap:20px}
+.editorial-home .reel-editorial,.editorial-home .works,.editorial-home .stage-pictures,.editorial-acting .stage-pictures,.editorial-home .press-grid{grid-template-columns:1fr}
+.editorial-home .lead-work{grid-row:auto}.editorial-home .lead-work img{aspect-ratio:16/9}.editorial-home .work:not(.lead-work) img{aspect-ratio:16/9}.editorial-home .stage-pictures figure:nth-child(2),.editorial-acting .stage-pictures figure:nth-child(2){margin-bottom:0}
+.editorial-home .stage-edit,.editorial-acting .stage-edit{margin-top:50px}
+.editorial-home .training-list a{grid-template-columns:34px 1fr auto;gap:10px;padding:19px 0}
+.editorial-home .mas-culture-grid,.mas-culture-page .mas-culture-grid{gap:0}
+.editorial-home .reel-editorial .caption{grid-column:auto}
+.editorial-acting .casting-grid{grid-template-columns:1fr;min-height:0}
+.editorial-acting .casting-portrait{min-height:0;max-height:none;aspect-ratio:1.2;order:-1}
+.editorial-acting .casting-grid>div{padding:35px 22px 48px}
+.editorial-acting .casting-actions{gap:15px!important}
+.mas-culture-page .culture-card-grid,.mas-culture-page .culture-book-grid,.mas-culture-page .venue-grid,.culture-days{gap:0}
+.mas-culture-page .culture-mast h1{font-size:clamp(65px,15vw,100px)}
+}
+/* Visual QA refinements: name legibility, on-image labels and a genuine stage illustration. */
+.editorial-home .hero h1{letter-spacing:-.052em!important;word-spacing:.035em}
+.editorial-home .hero .image-credit{top:20px;bottom:auto}
+.editorial-home .hero .hero-links a{color:#bfbfba}
+.editorial-acting .casting-hero .mas-kinetic-line span{color:#c4c4be!important}
+.mas-culture-page .culture-mast-layout{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:clamp(25px,5vw,80px)}
+.mas-culture-page .culture-mast-image{margin:0;align-self:center}
+.mas-culture-page .culture-mast-image img{display:block;width:100%;height:auto;aspect-ratio:1.13;object-fit:cover;filter:grayscale(100%) contrast(1.04)}
+.mas-culture-page .culture-mast-image figcaption{color:#bfc0ba;font:500 .62rem/1.5 Inter,Arial,sans-serif;letter-spacing:.10em;margin-top:10px}
+@media(max-width:650px){.mas-culture-page .culture-mast-layout{grid-template-columns:1fr}.mas-culture-page .culture-mast-image img{aspect-ratio:1.5}.editorial-home .hero .image-credit{top:12px;bottom:auto;right:12px}.editorial-home .hero h1{letter-spacing:-.045em!important}}
+/* A single photographic doorway to the cultural program (full archive lives on its own route). */
+.editorial-home #sahne-arasi{padding:0;background:#111;color:#fff;border:0}
+.editorial-home #sahne-arasi>.v8-culture-archive{display:none}
+.v8-culture-feature{display:grid;grid-template-columns:1.18fr .82fr;align-items:stretch}
+.v8-culture-feature>img{width:100%;height:100%;min-height:430px;object-fit:cover;filter:grayscale(100%) contrast(1.07)}
+.v8-culture-copy{align-self:center;padding:clamp(35px,5vw,85px)}
+.v8-culture-copy h2{font:400 clamp(55px,7vw,105px)/.9 Editorial,Georgia,serif;color:#f3f2ed;letter-spacing:-.055em;margin:22px 0 35px}
+.v8-culture-copy .eyebrow,.v8-culture-copy small{color:#c0c0bc}
+.v8-culture-copy a{color:#f3f2ed;border-bottom:1px solid #d4d3cf;text-decoration:none;font-size:1.1rem;padding-bottom:7px}
+.v8-culture-copy a span{margin-left:25px}
+.v8-culture-copy small{display:block;font-size:.7rem;letter-spacing:.1em;margin-top:30px}
+.mas-letter-stage{position:fixed;inset:0;z-index:2147482900;background:#111;color:#f5f3ee;display:grid;place-content:center;overflow:hidden;text-align:center;animation:mas-letter-exit 1950ms ease-in-out both}
+.mas-letter-title{font:400 clamp(58px,16vw,220px)/1 Editorial,Georgia,serif;letter-spacing:-.08em;display:flex;perspective:600px}
+.mas-letter-title span{display:block;animation:mas-letter-shift 1600ms cubic-bezier(.18,.75,.2,1) both;animation-delay:calc(var(--letter)*45ms)}
+.mas-letter-line{font:400 clamp(14px,2vw,24px)/1.5 Inter,Arial,sans-serif;letter-spacing:.12em;animation:mas-caption 650ms 400ms both}
+.mas-letter-skip{position:absolute;bottom:25px;right:25px;font:600 .85rem Inter,Arial,sans-serif;background:none;color:#f5f3ee;border:1px solid #888;padding:12px 18px}
+@keyframes mas-letter-shift{0%{opacity:0;transform:translateY(60px) rotateX(90deg) scale(.7)}35%,60%{opacity:1;transform:translate(0) rotateX(0) scale(1)}100%{opacity:0;transform:translateY(-70px) rotateX(-70deg) scale(1.5)}}
+@keyframes mas-letter-exit{0%,80%{opacity:1}100%{opacity:0}}
+@media(max-width:650px){.v8-culture-feature{grid-template-columns:1fr}.v8-culture-feature>img{min-height:0;height:auto;aspect-ratio:1.5}.v8-culture-copy{padding:35px 22px 50px}}
+@media(prefers-reduced-motion:reduce){.mas-letter-stage{display:none!important}}
+.editorial-home .hero h1 .mas-title-row{display:block;font:inherit;letter-spacing:inherit;line-height:inherit;margin:0;white-space:normal}
+.editorial-home .hero h1 .mas-title-row-1{font-size:1.12em;margin-top:.08em}
+.editorial-home .hero h1 .mas-title-word,.editorial-home .hero h1 .mas-title-char{display:inline-block;font:inherit;letter-spacing:inherit;line-height:inherit;margin:0}
+.editorial-home .hero h1.mas-title-in .mas-title-char{animation:mas-name-settle 750ms cubic-bezier(.19,.8,.26,1) both;animation-delay:calc(var(--char)*28ms)}
+@keyframes mas-name-settle{0%{opacity:0;transform:translateY(-.72em) rotate(-10deg)}58%{opacity:1;transform:translateY(.07em) rotate(1deg)}100%{opacity:1;transform:translateY(0) rotate(0)}}
+.mas-secret-stage{animation-duration:2430ms!important}
+.mas-secret-stage::before,.mas-secret-stage::after{background:#494b49!important;animation-duration:850ms!important}
+.mas-secret-inner{position:relative;animation:secret-content 550ms 350ms both!important}
+.mas-secret-inner h2{font-family:Playfair,Georgia,serif!important;font-size:clamp(43px,7vw,93px)!important;line-height:.96}
+.mas-secret-inner::before{content:'';position:absolute;inset:-8vh -12vw;z-index:-1;border:1px solid #61635e;transform:perspective(600px) rotateX(17deg) scale(.7);animation:mas-tunnel 980ms 160ms both}
+@keyframes mas-tunnel{0%{opacity:0;transform:perspective(600px) rotateX(40deg) scale(.25)}75%,100%{opacity:.62;transform:perspective(600px) rotateX(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){.editorial-home .hero h1.mas-title-in .mas-title-char{animation:none}}
+/* V10 culture-image framing: existing showreel frame, not an invented portrait. */
+.mas-culture-page .culture-mast-image img[src="/mas-performance-closeup.webp"]{object-position:53% 42%;filter:grayscale(1) brightness(1.13) contrast(1.025)}
